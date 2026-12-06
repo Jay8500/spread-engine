@@ -5,12 +5,13 @@ import { CodeBlock } from '../shared/code-block';
 import { Icon } from '../shared/icon';
 import { EngineLogo, EngineMark } from '../shared/logo';
 import { Waitlist } from '../shared/waitlist';
+import { MoreFromApps } from '../shared/more-from-apps';
 import { AUDIENCE, CODE, CREDITS, FAQ, NEED_LABEL, FEATURES, PREREQS, PRESETS, SAFETY, STACK, STACKS, STEPS, TECHS, VERSIONS } from './content';
 
 /** Cover page for engine.spreadapps.in — what the engine does, setup steps, code, versions + waitlist. */
 @Component({
   selector: 'se-home',
-  imports: [RouterLink, Icon, EngineLogo, EngineMark, Waitlist, CodeBlock, AdSlot],
+  imports: [RouterLink, Icon, EngineLogo, EngineMark, Waitlist, CodeBlock, AdSlot, MoreFromApps],
   template: `
     <!-- Nav -->
     <header class="sticky top-0 z-30 border-b border-line/70 bg-white/85 backdrop-blur">
@@ -376,6 +377,9 @@ import { AUDIENCE, CODE, CREDITS, FAQ, NEED_LABEL, FEATURES, PREREQS, PRESETS, S
         </p>
       </div>
     </section>
+
+    <se-more-apps current="engine" />
+    <div class="h-10"></div>
 
     <footer class="border-t border-line">
       <div class="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 py-8 text-center text-sm text-muted sm:flex-row sm:justify-between sm:text-left">
