@@ -383,7 +383,6 @@ import { AUDIENCE, CODE, CREDITS, FAQ, NEED_LABEL, FEATURES, PREREQS, PRESETS, S
         <p>A <a href="https://spreadapps.in" class="font-semibold text-ink hover:text-brand">Spread Apps™</a> product · Made with <span class="text-rose-500">❤️</span> for India · © {{ year }}</p>
         <div class="flex gap-4">
           <a href="https://tools.spreadapps.in" class="font-semibold hover:text-brand">Free tools</a>
-          <a href="https://setu.spreadapps.in" class="font-semibold hover:text-brand">Setu</a>
           <a routerLink="/privacy" class="font-semibold hover:text-brand">Privacy</a>
         </div>
       </div>
