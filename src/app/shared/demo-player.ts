@@ -19,7 +19,7 @@ const SCENES: Scene[] = [
     url: '',
     preview: 'empty',
     lines: [
-      { k: 'cmd', t: 'npm create spread-app@latest my-app' },
+      { k: 'cmd', t: 'npx create-spread-app@latest my-app' },
       { k: 'ask', t: '? What are you building?  SaaS' },
       { k: 'ask', t: '? Features  Login · Emails · Devices · Admin' },
       { k: 'ask', t: '? Brand colour  #0d9488' },

@@ -68,7 +68,7 @@ import { AUDIENCE, CODE, CREDITS, FAQ, NEED_LABEL, FEATURES, PREREQS, PRESETS, S
                 <span class="ml-2 font-mono text-[11px] text-slate-500">~/projects</span>
               </div>
               <div class="space-y-1 p-4 font-mono text-[12.5px] leading-relaxed text-slate-300 sm:p-5">
-                <p><span class="text-brand-3">$</span> npm create spread-app my-app</p>
+                <p><span class="text-brand-3">$</span> npx create-spread-app@latest my-app</p>
                 <p class="pt-1"><span class="text-brand-4">?</span> What are you building? <span class="text-white">SaaS</span></p>
                 <p><span class="text-brand-4">?</span> Features <span class="text-white">Login · Emails · Devices · Admin</span></p>
                 <p><span class="text-brand-4">?</span> Payments <span class="text-white">Razorpay</span></p>
@@ -102,7 +102,7 @@ import { AUDIENCE, CODE, CREDITS, FAQ, NEED_LABEL, FEATURES, PREREQS, PRESETS, S
         <p class="mt-2 max-w-2xl text-muted">Pick a stack when you create a project. Each stack is its own package with its own versions, so new stacks never break old ones.</p>
         <div class="card mt-6 overflow-hidden bg-[#0b1220] font-mono text-[12.5px] leading-relaxed text-slate-300">
           <div class="p-4 sm:p-5">
-            <p><span class="text-brand-3">$</span> npx create-spread-app my-app</p>
+            <p><span class="text-brand-3">$</span> npx create-spread-app@latest my-app</p>
             <p class="pt-1"><span class="text-brand-4">?</span> Choose a stack</p>
             @for (s of stacks; track s.name; let first = $first) {
               <p class="pl-3" [class]="first ? 'text-white' : 'text-slate-500'">{{ first ? '●' : '○' }} {{ s.name }} <span class="text-slate-500">– {{ s.tech.slice(0, 3).join(' + ') }}</span>@if (!s.live) { <span class="text-slate-600"> (coming soon)</span> }</p>

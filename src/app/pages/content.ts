@@ -132,7 +132,7 @@ export const CODE = [
     id: 'create',
     label: 'New project',
     file: 'terminal',
-    code: `npm create spread-app@latest my-app
+    code: `npx create-spread-app@latest my-app
 
 ? What are you building?   SaaS (login + payments + admin)
 ? Backend                  Supabase
