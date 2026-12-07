@@ -61,7 +61,7 @@ import { EngineLogo } from '../shared/logo';
         </section>
         <section>
           <h2>Grievance officer / contact</h2>
-          <p><b>Jaya Krishna Lakkoju</b>, Spread Apps, Hyderabad, Telangana, India<br />Email: <a href="mailto:jay.lakkoju@gmail.com?subject=Spread%20Engine%20privacy">jay.lakkoju&#64;gmail.com</a> (subject “Spread Engine privacy”)</p>
+          <p><b>Jaya Krishna Lakkoju</b>, Spread Apps, Secunderabad, Telangana, India<br />Write to us through the <a href="https://tools.spreadapps.in/contact">Spread Apps contact form</a> and start your message with “Spread Engine privacy”.</p>
           <p>If you are not satisfied with our reply, you may complain to the Data Protection Board of India.</p>
         </section>
       </div>
