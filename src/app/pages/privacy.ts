@@ -21,7 +21,7 @@ import { EngineLogo } from '../shared/logo';
       <div class="prose-se mt-8 space-y-6 text-[15px] leading-relaxed">
         <section>
           <h2>Who we are</h2>
-          <p>Spread Engine is a Spread Apps™ product run by <b>Lakkoju Jaya Krishna</b> (Spread Apps, Udyam-registered micro enterprise, Hyderabad, Telangana, India). For this site we are the <b>Data Fiduciary</b>.</p>
+          <p>Spread Engine is a Spread Apps™ product run by <b>Jaya Krishna Lakkoju</b> (Spread Apps, Udyam-registered micro enterprise, Hyderabad, Telangana, India). For this site we are the <b>Data Fiduciary</b>.</p>
         </section>
         <section>
           <h2>What we collect, and why</h2>
@@ -61,7 +61,7 @@ import { EngineLogo } from '../shared/logo';
         </section>
         <section>
           <h2>Grievance officer / contact</h2>
-          <p><b>Lakkoju Jaya Krishna</b>, Spread Apps, Hyderabad, Telangana, India<br />Email: <a href="mailto:jay.lakkoju@gmail.com?subject=Spread%20Engine%20privacy">jay.lakkoju&#64;gmail.com</a> (subject “Spread Engine privacy”)</p>
+          <p><b>Jaya Krishna Lakkoju</b>, Spread Apps, Hyderabad, Telangana, India<br />Email: <a href="mailto:jay.lakkoju@gmail.com?subject=Spread%20Engine%20privacy">jay.lakkoju&#64;gmail.com</a> (subject “Spread Engine privacy”)</p>
           <p>If you are not satisfied with our reply, you may complain to the Data Protection Board of India.</p>
         </section>
       </div>
